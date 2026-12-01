@@ -1,0 +1,26 @@
+asset_id,asset_type,fleet,make_model,home_pit,nominal_payload_t
+HT01,Haul truck,Load and haul,CAT 793F,,227
+HT02,Haul truck,Load and haul,CAT 793F,,227
+HT03,Haul truck,Load and haul,CAT 793F,,227
+HT04,Haul truck,Load and haul,CAT 793F,,227
+HT05,Haul truck,Load and haul,CAT 793F,,227
+HT06,Haul truck,Load and haul,CAT 793F,,227
+HT07,Haul truck,Load and haul,CAT 793F,,227
+HT08,Haul truck,Load and haul,CAT 793F,,227
+HT09,Haul truck,Load and haul,CAT 793F,,227
+HT10,Haul truck,Load and haul,CAT 793F,,227
+HT11,Haul truck,Load and haul,CAT 793F,,227
+HT12,Haul truck,Load and haul,CAT 793F,,227
+EX01,Excavator,Load and haul,Hitachi EX3600,Pit A,
+EX02,Excavator,Load and haul,Hitachi EX3600,Pit A,
+EX03,Excavator,Load and haul,Liebherr R9400,Pit B,
+EX04,Excavator,Load and haul,Liebherr R9400,Pit B,
+DZ01,Dozer,Ancillary,CAT D11,,
+DZ02,Dozer,Ancillary,CAT D11,,
+DZ03,Dozer,Ancillary,CAT D11,,
+DZ04,Dozer,Ancillary,CAT D11,,
+GR01,Grader,Ancillary,CAT 16M,,
+GR02,Grader,Ancillary,CAT 16M,,
+WC01,Water cart,Ancillary,CAT 777 water cart,,
+WC02,Water cart,Ancillary,CAT 777 water cart,,
+WC03,Water cart,Ancillary,CAT 777 water cart,,

@@ -1,0 +1,362 @@
+/* ===== Variables ===== */
+:root {
+    --bg: #F0EEEB;
+    --card-bg: #FFFFFF;
+    --text: #2B2B2B;
+    --text-muted: #6B6B6B;
+    --border: #E5DFD3;
+    --border-hover: #C9BFAE;
+    --accent: #8B5E3C;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* ===== Base ===== */
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: system-ui, sans-serif;
+    line-height: 1.6;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 64px;
+}
+
+h1 {
+    font-size: 3rem;
+    font-weight: 600;
+    letter-spacing: -0.5px;
+    margin-bottom: 0;
+}
+
+h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-top: 0;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ===== Header ===== */
+header {
+    margin-bottom: 48px;
+}
+
+header p {
+    font-size: 1.2rem;
+    color: var(--text-muted);
+    margin-top: 4px;
+}
+
+.back-link {
+    font-size: 0.95rem;
+}
+
+/* ===== Navigation ===== */
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+nav a {
+    color: var(--text);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* ===== Links ===== */
+a {
+    color: var(--accent);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+a:hover {
+    color: var(--text);
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+}
+
+/* ===== Buttons ===== */
+.button {
+    display: inline-block;
+    background-color: var(--accent);
+    color: #FFFFFF;
+    padding: 10px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-top: 8px;
+}
+
+.button:hover {
+    opacity: 0.85;
+    color: #FFFFFF;
+}
+
+/* ===== Sections ===== */
+section {
+    padding: 40px 0;
+    border-top: 1px solid var(--border);
+}
+
+/* ===== About ===== */
+.about-text {
+    font-size: 1.15rem;
+}
+
+.note {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
+/* ===== Skills ===== */
+.skill-group {
+    margin-bottom: 20px;
+}
+
+.skill-group h3 {
+    font-size: 1rem;
+    margin-bottom: 8px;
+    color: var(--text-muted);
+}
+
+.skills {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.skills li {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    border: 1px solid var(--border-hover);
+    border-radius: 20px;
+    padding: 4px 14px;
+    font-size: 0.9rem;
+    transition: transform 0.2s ease;
+}
+
+.skills li:hover {
+    transform: scale(1.05);
+}
+
+.skills li i {
+    font-size: 1rem;
+}
+
+.skills li img {
+    width: 1rem;
+    height: 1rem;
+}
+
+/* ===== Project cards ===== */
+.project {
+    display: block;
+    color: var(--text);
+    text-decoration: none;
+    background-color: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 24px;
+    margin-bottom: 20px;
+    max-width: 450px;
+    text-align: center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.project:hover {
+    color: var(--text);
+    border-color: var(--border-hover);
+    transform: scale(1.03);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.project h3 {
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+.project p {
+    margin: 0;
+    color: var(--text-muted);
+}
+
+.project-thumb {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto 16px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+}
+
+.project-link {
+    display: inline-block;
+    margin-top: 12px;
+    color: var(--accent);
+    font-weight: 500;
+    font-size: 0.95rem;
+}
+
+/* ===== Tabs ===== */
+.tab-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 16px 0 12px;
+}
+
+.tab-button {
+    font-family: inherit;
+    font-size: 0.9rem;
+    padding: 6px 16px;
+    border: 1px solid var(--border-hover);
+    border-radius: 20px;
+    background-color: transparent;
+    color: var(--text);
+    cursor: pointer;
+}
+
+.tab-button:hover {
+    border-color: var(--accent);
+}
+
+.tab-button.active {
+    background-color: var(--accent);
+    border-color: var(--accent);
+    color: #FFFFFF;
+}
+
+.tab-panel {
+    display: none;
+}
+
+.tab-panel.active {
+    display: block;
+}
+
+/* ===== Project page ===== */
+.stage {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 24px;
+    margin-top: 24px;
+}
+
+.stage-number {
+    color: var(--accent);
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.stage h3 {
+    margin-top: 4px;
+}
+
+.stage-img {
+    width: 100%;
+    max-width: 900px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    margin: 12px auto 0;
+}
+
+.report-link {
+    text-align: center;
+    margin: 16px 0 0;
+    font-size: 0.9rem;
+}
+
+.findings li {
+    margin-bottom: 10px;
+}
+
+/* ===== Transitions between stages ===== */
+.transition {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 8px 0;
+}
+
+.transition-line {
+    width: 2px;
+    height: 28px;
+    background-color: var(--border-hover);
+}
+
+.transition-step {
+    font-weight: 600;
+    color: var(--accent);
+    margin: 8px 0 4px;
+}
+
+.transition-text {
+    max-width: 520px;
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    margin: 0 0 12px;
+}
+
+.transition-tools {
+    justify-content: center;
+    margin-bottom: 8px;
+}
+
+.transition-link {
+    font-size: 0.9rem;
+    margin: 4px 0 8px;
+}
+
+/* ===== Footer ===== */
+footer {
+    border-top: 1px solid var(--border);
+    padding-top: 24px;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+/* ===== Mobile ===== */
+@media (max-width: 600px) {
+    body {
+        padding: 24px 20px;
+    }
+
+    h1 {
+        font-size: 2.2rem;
+    }
+
+    header p {
+        font-size: 1.05rem;
+    }
+
+    .stage {
+        padding: 16px;
+    }
+
+    .project {
+        max-width: none;
+    }
+}

@@ -1,0 +1,7 @@
+mine_operations:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: mine.duckdb
+      external_root: "C:/Users/Zac/mine_project/gold"

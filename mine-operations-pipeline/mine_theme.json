@@ -1,0 +1,24 @@
+{
+  "name": "Red Gully Mine",
+  "dataColors": ["#8B5E3C", "#2F6B8A", "#C9A227", "#5B8C5A", "#7A4E9C", "#6B6B6B", "#C0504D", "#4BACC6"],
+  "background": "#FFFFFF",
+  "foreground": "#2B2B2B",
+  "tableAccent": "#8B5E3C",
+  "good": "#5B8C5A",
+  "neutral": "#C9A227",
+  "bad": "#C0504D",
+  "visualStyles": {
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#F0EEEB" } }, "transparency": 0 }]
+      }
+    },
+    "*": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#E5DFD3" } }, "radius": 8 }],
+        "title": [{ "fontColor": { "solid": { "color": "#2B2B2B" } }, "fontSize": 11 }]
+      }
+    }
+  }
+}

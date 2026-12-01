@@ -1,0 +1,49 @@
+{
+  "name": "WA Ochre Light",
+  "dataColors": ["#C27C1E", "#A23E22", "#7D8A57", "#D9B57A", "#6E3420", "#5E7A7E", "#B85F30", "#9A8866"],
+  "foreground": "#2B1D16",
+  "foregroundNeutralSecondary": "#6B5443",
+  "foregroundNeutralTertiary": "#9A8470",
+  "background": "#FBF3E6",
+  "backgroundLight": "#F5E8D2",
+  "backgroundNeutral": "#E6D3B6",
+  "tableAccent": "#C27C1E",
+  "good": "#5F7A3E",
+  "neutral": "#C27C1E",
+  "bad": "#A23E22",
+  "maximum": "#A23E22",
+  "center": "#D9B57A",
+  "minimum": "#FBF3E6",
+  "textClasses": {
+    "callout": {"fontFace": "Segoe UI Semibold", "color": "#2B1D16"},
+    "title":   {"fontFace": "Segoe UI Semibold", "color": "#2B1D16"},
+    "header":  {"fontFace": "Segoe UI Semibold", "color": "#2B1D16"},
+    "label":   {"fontFace": "Segoe UI", "color": "#6B5443"}
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{"show": true, "color": {"solid": {"color": "#FBF3E6"}}, "transparency": 0}],
+        "border": [{"show": true, "color": {"solid": {"color": "#E6D3B6"}}, "radius": 6}],
+        "title": [{"fontColor": {"solid": {"color": "#2B1D16"}}}],
+        "subTitle": [{"fontColor": {"solid": {"color": "#6B5443"}}}],
+        "legend": [{"labelColor": {"solid": {"color": "#6B5443"}}}],
+        "categoryAxis": [{"labelColor": {"solid": {"color": "#6B5443"}}, "titleColor": {"solid": {"color": "#6B5443"}}, "gridlineColor": {"solid": {"color": "#EBDCC4"}}}],
+        "valueAxis": [{"labelColor": {"solid": {"color": "#6B5443"}}, "titleColor": {"solid": {"color": "#6B5443"}}, "gridlineColor": {"solid": {"color": "#EBDCC4"}}}],
+        "labels": [{"color": {"solid": {"color": "#2B1D16"}}}]
+      }
+    },
+    "textbox": {
+      "*": {
+        "background": [{"show": false}],
+        "border": [{"show": false}]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{"color": {"solid": {"color": "#F7D4A3"}}, "transparency": 0}],
+        "outspace": [{"color": {"solid": {"color": "#F7D4A3"}}, "transparency": 0}]
+      }
+    }
+  }
+}

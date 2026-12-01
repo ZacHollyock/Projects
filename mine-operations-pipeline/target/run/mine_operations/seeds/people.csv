@@ -1,0 +1,11 @@
+
+    
+    
+    truncate table "mine"."main"."people";
+    -- dbt seed --
+    
+          COPY "mine"."main"."people" FROM 'C:\Users\zacho\OneDrive\Desktop\Projects\mine-operations-pipeline\seeds\people.csv' (FORMAT CSV, HEADER TRUE, DELIMITER ',')
+        
+
+;
+  

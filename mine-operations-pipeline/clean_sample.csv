@@ -1,0 +1,12 @@
+shift_date,shift,truck,truck_operator,excavator,bench_rl,material,fe_grade_pct,destination,dump_time,payload_t
+2026-06-11,Day,HT01,Brad Hall,EX01,490,Waste,32.8,Waste Dump North,2026-06-11 11:29:00,218.7
+2026-06-11,Day,HT02,Cody Walker,EX01,490,Waste,32.4,Waste Dump North,2026-06-11 11:31:57,223.5
+2026-06-11,Day,HT03,Kim Hill,EX01,490,Waste,32.6,Waste Dump North,2026-06-11 11:33:09,228.4
+2026-06-11,Day,HT08,Rose Young,EX03,465,Waste,45.1,Waste Dump South,2026-06-11 11:36:00,231.0
+2026-06-11,Day,HT04,Leah Turner,EX02,480,HG Ore,61.8,Primary Crusher,2026-06-11 11:44:00,216.1
+2026-06-11,Day,HT11,Dan Morgan,EX04,455,HG Ore,61.5,Primary Crusher,2026-06-11 11:51:00,
+2026-06-11,Day,HT05,Shane Ellis,EX02,480,HG Ore,62.7,Primary Crusher,2026-06-11 11:51:23,224.5
+2026-06-11,Day,HT09,Ruby Wood,EX03,465,Waste,,Waste Dump South,2026-06-11 11:54:00,232.3
+2026-06-11,Day,HT10,Reece Shaw,EX04,455,HG Ore,61.4,Primary Crusher,2026-06-11 11:54:00,229.1
+2026-06-11,Day,HT06,Luke Green,EX02,480,HG Ore,62.0,Primary Crusher,2026-06-11 12:04:40,230.7
+2026-06-11,Day,HT12,Ryan Stewart,EX04,455,HG Ore,62.4,Primary Crusher,2026-06-11 12:08:00,209.0

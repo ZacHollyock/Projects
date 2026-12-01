@@ -1,0 +1,11 @@
+wo_number,asset_id,work_type,component,down_time,up_time,downtime_hrs,comment
+WO260341,DZ04,Planned,Service,2026-03-24 09:26:00,2026-03-24 16:23:00,7.0,DZ004 1000hr serv and filter change
+WO260342,HT09,Unplanned,Hydraulics,2026-03-24 13:30:00,2026-03-24 18:38:00,5.1,"HT009 hyd leak on hoist cylinder, repl seals"
+WO260343,WC02,Planned,Service,2026-03-24 17:23:00,2026-03-25 05:21:00,12.0,WC002 250hr service
+WO260344,HT03,Planned,Service,2026-03-25 08:47:00,2026-03-25 18:00:00,9.2,ht03 1000hr service and filter change
+WO260345,HT11,Unplanned,Engine,2026-03-25 22:21:00,2026-03-26 07:35:00,9.2,"ht011 oil leak from rocker cover, R&R gasket"
+WO260346,EX02,Unplanned,Engine,2026-03-26 07:22:00,2026-03-26 10:21:00,3.0,"EX002 engine fault code, repl fuel filter and sensor"
+WO260347,DZ01,Planned,Service,2026-03-26 15:24:00,2026-03-26 21:57:00,6.5,dz001 500hr PM service completed
+WO260348,HT08,Planned,Service,2026-03-27 06:12:00,2026-03-27 15:16:00,9.1,Truck 8 250hr service
+WO260349,HT06,Unplanned,Body,2026-03-27 13:49:00,2026-03-28 14:14:00,24.4,"HT006 tray liner plate cracked, welded repair"
+WO260350,HT09,Unplanned,Engine,2026-03-27 23:31:00,2026-03-28 17:28:00,17.9,"HT009 engine low power, R&R injectors"

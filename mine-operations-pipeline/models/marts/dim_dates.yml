@@ -1,0 +1,12 @@
+version: 2
+
+models:
+  - name: dim_date
+    description: Calendar table, one row per day.
+    columns:
+      - name: date_day
+        data_tests:
+          - unique
+          - not_null
+
+          

@@ -1,0 +1,10 @@
+name: mine_operations
+version: "1.0"
+profile: mine_operations
+model-paths: ["models"]
+
+models:
+  mine_project:
+    marts:
+      +materialized: external
+      +format: parquet

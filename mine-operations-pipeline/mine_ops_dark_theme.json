@@ -1,0 +1,43 @@
+{
+  "name": "Mine Ops Dark",
+  "dataColors": ["#F2A900", "#4FA3D9", "#2ECC71", "#E74C3C", "#9B7FD1", "#A0A8B0", "#E67E22", "#1ABC9C"],
+  "background": "#2A3038",
+  "foreground": "#FFFFFF",
+  "tableAccent": "#F2A900",
+  "good": "#2ECC71",
+  "neutral": "#F2A900",
+  "bad": "#E74C3C",
+  "textClasses": {
+    "callout": { "fontSize": 28, "fontFace": "Segoe UI Semibold", "color": "#FFFFFF" },
+    "title": { "fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#FFFFFF" },
+    "header": { "fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#FFFFFF" },
+    "label": { "fontSize": 10, "fontFace": "Segoe UI", "color": "#A0A8B0" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "show": true, "color": { "solid": { "color": "#2A3038" } }, "transparency": 0 }],
+        "border": [{ "show": false, "radius": 8 }],
+        "dropShadow": [{ "show": false }],
+        "visualHeader": [{ "background": { "solid": { "color": "#2A3038" } }, "foreground": { "solid": { "color": "#A0A8B0" } }, "border": { "solid": { "color": "#2A3038" } } }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#1E2328" } }, "transparency": 0 }],
+        "outspace": [{ "color": { "solid": { "color": "#15191D" } }, "transparency": 0 }]
+      }
+    },
+    "slicer": {
+      "*": {
+        "header": [{ "fontColor": { "solid": { "color": "#A0A8B0" } }, "textSize": 9 }],
+        "items": [{ "fontColor": { "solid": { "color": "#FFFFFF" } }, "background": { "solid": { "color": "#2A3038" } }, "textSize": 10 }]
+      }
+    },
+    "textbox": {
+      "*": {
+        "background": [{ "show": false }]
+      }
+    }
+  }
+}

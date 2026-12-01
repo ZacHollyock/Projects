@@ -1,0 +1,15 @@
+version: 2
+
+models:
+  - name: dim_equipment
+    description: One row per machine, from the site asset register.
+    columns:
+      - name: asset_id
+        data_tests:
+          - unique
+          - not_null
+      - name: fleet
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['Load and haul', 'Ancillary']

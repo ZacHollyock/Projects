@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mine Operations Data Pipeline</title>
+    <link rel="stylesheet" href="../styles.css">
+    <!-- Iconify: loads every tool logo on this page -->
+    <script src="https://code.iconify.design/iconify-icon/2.1.0/iconify-icon.min.js"></script>
+</head>
+<body>
+    <header>
+        <a href="../index.html#projects">← Back to projects</a>
+        <h1>Mine Operations Data Pipeline</h1>
+        <p>Transforming imperfect site data into a unified production, maintenance and safety dashboard.</p>
+    </header>
+
+    <section id="overview">
+        <h2>Overview</h2>
+        <p class="about-text">Mine site data was spread across messy Excel files with no single source of truth. I built a pipeline that ingests, cleans and models the data, then brings it together in one Power BI dashboard.</p>
+    </section>
+
+    <section id="pipeline">
+        <h2>The pipeline</h2>
+
+        <!-- ===== Stage 1: Raw data ===== -->
+        <div class="stage">
+            <span class="stage-number">01</span>
+            <h3>Raw data</h3>
+            <p>Production, maintenance and HSE data arrived as separate Excel files with inconsistent equipment IDs, mixed date formats, duplicate rows and missing shifts.</p>
+
+            <div class="tabs">
+                <div class="tab-buttons">
+                    <button class="tab-button active" data-tab="production">Production</button>
+                    <button class="tab-button" data-tab="maintenance">Maintenance</button>
+                    <button class="tab-button" data-tab="hse">HSE</button>
+                </div>
+
+                <img src="../images/messy_data_sample.jpg" alt="Raw production export with problems highlighted"
+                     class="stage-img tab-panel active" id="production">
+                <img src="../images/maintenance_data_sample.jpg" alt="Raw maintenance downtime log with problems highlighted"
+                     class="stage-img tab-panel" id="maintenance">
+                <img src="../images/hse_data_sample.jpg" alt="Raw HSE leading indicator matrix with problems highlighted"
+                     class="stage-img tab-panel" id="hse">
+            </div>
+        </div>
+
+        <!-- ===== Transition: Ingest ===== -->
+        <div class="transition">
+            <span class="transition-line"></span>
+            <p class="transition-step">↓ Ingest</p>
+            <p class="transition-text">All Excel sheets are loaded into the raw layer unchanged, tagged with their source file and sheet.</p>
+            <ul class="skills transition-tools">
+                <li><iconify-icon icon="logos:python"></iconify-icon> Python</li>
+                <li><iconify-icon icon="logos:pandas"></iconify-icon> pandas</li>
+                <li><iconify-icon icon="devicon:duckdb"></iconify-icon> DuckDB</li>
+            </ul>
+            <a href="#" class="transition-link">View ingestion script →</a>
+            <span class="transition-line"></span>
+        </div>
+
+        <!-- ===== Stage 2: Cleaning ===== -->
+        <div class="stage">
+            <span class="stage-number">02</span>
+            <h3>Cleaning</h3>
+            <p>The same records after cleaning in dbt. Every cell that was wrong in the raw data is shaded green: IDs standardised, names matched to the roster, dates and units fixed, duplicates removed, and new columns such as downtime hours and failed component worked out.</p>
+
+            <div class="tabs">
+                <div class="tab-buttons">
+                    <button class="tab-button active" data-tab="clean-production">Production</button>
+                    <button class="tab-button" data-tab="clean-maintenance">Maintenance</button>
+                    <button class="tab-button" data-tab="clean-hse">HSE</button>
+                </div>
+
+                <img src="../images/clean_data_sample.jpg" alt="Production loads after cleaning, fixed values in green"
+                     class="stage-img tab-panel active" id="clean-production">
+                <img src="../images/clean_maintenance_sample.jpg" alt="Maintenance work orders after cleaning, fixed values in green"
+                     class="stage-img tab-panel" id="clean-maintenance">
+                <img src="../images/clean_hse_sample.jpg" alt="HSE leading indicators after cleaning, one row per person per day per metric"
+                     class="stage-img tab-panel" id="clean-hse">
+            </div>
+        </div>
+
+        <!-- ===== Transition: Model ===== -->
+        <div class="transition">
+            <span class="transition-line"></span>
+            <p class="transition-step">↓ Model</p>
+            <p class="transition-text">Cleaned tables are reshaped into fact and dimension marts in dbt, ready for reporting.</p>
+            <ul class="skills transition-tools">
+                <li><iconify-icon icon="logos:dbt-icon"></iconify-icon> dbt</li>
+                <li><iconify-icon icon="devicon:duckdb"></iconify-icon> DuckDB</li>
+            </ul>
+            <a href="#" class="transition-link">View dbt models →</a>
+            <span class="transition-line"></span>
+        </div>
+
+        <!-- ===== Stage 3: Data marts ===== -->
+        <div class="stage">
+            <span class="stage-number">03</span>
+            <h3>Data marts</h3>
+            <p>The clean data is organised into a star schema: three fact tables (loads, downtime and HSE) linked to shared date, equipment and people dimensions. Every report can be filtered the same way, and totals like tonnes are never double counted.</p>
+
+            <div class="tabs">
+                <div class="tab-buttons">
+                    <button class="tab-button active" data-tab="mart-model">Data model</button>
+                    <button class="tab-button" data-tab="mart-sample">Mart sample</button>
+                </div>
+
+                <img src="../images/data_marts.png" alt="Star schema with fact tables for loads, downtime and HSE linked to date, equipment and people dimensions"
+                     class="stage-img tab-panel active" id="mart-model">
+                <img src="../images/mart_table.png" alt="Sample rows from the fct_loads mart queried in DuckDB"
+                     class="stage-img tab-panel" id="mart-sample">
+            </div>
+        </div>
+
+        <!-- ===== Transition: Visualise ===== -->
+        <div class="transition">
+            <span class="transition-line"></span>
+            <p class="transition-step">↓ Visualise</p>
+            <p class="transition-text">The marts feed a Power BI report with KPIs calculated once in DAX and reused across every page.</p>
+            <ul class="skills transition-tools">
+                <li><iconify-icon icon="logos:microsoft-power-bi"></iconify-icon> Power BI</li>
+                <li><iconify-icon icon="tabler:math-function"></iconify-icon> DAX</li>
+            </ul>
+            <span class="transition-line"></span>
+        </div>
+
+        <!-- ===== Stage 4: Dashboard ===== -->
+        <div class="stage">
+            <span class="stage-number">04</span>
+            <h3>Dashboard</h3>
+            <p>One report covering production, maintenance and safety, filtered by the same date, crew and equipment slicers.</p>
+
+            <div class="tabs">
+                <div class="tab-buttons">
+                    <button class="tab-button active" data-tab="dash-production">Production</button>
+                    <button class="tab-button" data-tab="dash-maintenance">Maintenance</button>
+                    <button class="tab-button" data-tab="dash-hse">HSE</button>
+                </div>
+
+                <img src="../images/dashboard_production.png" alt="Production dashboard showing total tonnes, load count, payload compliance, strip ratio and tonnes by shift, destination and truck"
+                     class="stage-img tab-panel active" id="dash-production">
+                <img src="../images/dashboard_maintenance.png" alt="Maintenance dashboard showing physical availability, MTBF, MTTR, a downtime Pareto by component, bad-actor scatter and downtime heatmap"
+                     class="stage-img tab-panel" id="dash-maintenance">
+                <img src="../images/dashboard_hse.png" alt="HSE dashboard showing a crew safety scorecard, weekly hazard reports vs near misses, hazard reports by role and crew rankings"
+                     class="stage-img tab-panel" id="dash-hse">
+            </div>
+            <p class="report-link"><a href="../images/Bi_dashboard.pdf" target="_blank" rel="noopener">Download the full report (PDF)</a></p>
+        </div>
+    </section>
+
+    <!-- ===== Findings ===== -->
+    <section id="findings">
+        <h2>Key findings</h2>
+        <ul>
+            <li>EX04 consistently ran below target payload, pointing to a loading or truck-matching issue worth investigating.</li>
+            <li>[Your finding from the maintenance page]</li>
+            <li>[Your finding from the HSE page]</li>
+        </ul>
+    </section>
+
+    <!-- ===== Next steps ===== -->
+    <section id="next-steps">
+        <h2>What I'd improve</h2>
+        <ul>
+            <li>Move the data lake from DuckDB to Azure so data refreshes automatically.</li>
+            <li>[Another improvement, e.g. data quality tests in dbt]</li>
+        </ul>
+    </section>
+
+    <script src="../script.js"></script>
+</body>
+</html>
